@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    font-family: "Play", sans-serif;
+}
+
+.header {
+    background-color: green;
+    padding: 30px;
+}
+
+.main-content {
+    padding: 30px;
+}
+
+.footer {
+    padding: 30px;
+    background-color: darkgreen;
+    color: antiquewhite;
+}
+
+.footer-link {
+    color: antiquewhite;
+}
+
+
+
